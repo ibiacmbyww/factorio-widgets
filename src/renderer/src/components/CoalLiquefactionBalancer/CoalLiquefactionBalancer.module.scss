@@ -1,0 +1,43 @@
+.coal-liquefaction-balancer {
+    max-width: 100svw;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: max-content 1fr;
+    label, dl, .section {
+        display: grid;
+        grid-template-columns: subgrid;
+        grid-column-start: 1;
+        grid-column-end: 3;
+        align-items: center;
+        gap: 1rem;
+        // padding: 4px;
+    }
+
+    input {
+        border: 0;
+        padding: 0;
+        margin: 0;
+
+        &[type="number"] {
+            height: 1.75rem;
+            text-align: right;
+        }
+    }
+
+    select {
+        height: 1.75rem;
+        text-align: right;
+    }
+
+    .section {
+        border: 3px solid white;
+        // outline: 1px solid red;
+        padding: 1rem;
+
+        & > .section {
+            border: 2px solid #ffffff88;
+        }
+        // padding: .5rem 1rem;
+        // grid-template-columns: max-content 1fr;
+    }
+}
